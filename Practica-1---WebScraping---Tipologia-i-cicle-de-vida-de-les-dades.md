@@ -5,7 +5,7 @@
 ### Assignatura  Tipologia i cicle de vida de les dades aula 1
 ### Practica 1 – Web scraping
 
-Explicació de l'equip .....
+L'equip format pel Toni i la Marta ha treballant amb ganes i il·lusió en aquesta pràctica. La sinergia de dos persones amb perfils professionals molts diferents es veu reflectit en el resultat final. Hem treballat de manera organitzada i creiem que el resultat ha estat molt bo.
 
 **Contingut:**
 > * Document amb respostes de la pràctita
