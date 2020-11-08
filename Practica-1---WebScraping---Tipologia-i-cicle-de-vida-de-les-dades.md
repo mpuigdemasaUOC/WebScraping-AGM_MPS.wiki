@@ -24,4 +24,4 @@ L'objectiu d'aquest activitat pràctica de *Web Scrapping* ha sigut proporcionar
 
 ***DOI***
 
-[doi](LINK)
+[doi](https://doi.org/10.5281/zenodo.4244203)
