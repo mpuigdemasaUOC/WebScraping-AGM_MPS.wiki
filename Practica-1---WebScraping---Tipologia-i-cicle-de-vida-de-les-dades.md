@@ -12,10 +12,11 @@ L'equip format pel Toni i la Marta ha treballant amb ganes i il·lusió en aques
 
 ***CONTINGUTS DE L'ENTREGA:***
 
-* Document en format pdf que inclou les respostes de la pràctita: xxx.pdf
-* Codi python : xxx-py
-* DataSet amb les dades resultants: xxx.csv
-Prova vprvo
+* Document en format pdf que inclou les respostes de la pràctita: Pra1_Covid_MP_AG_Web_Scrapping.pdf
+* Codi python per a Web Scrapping: Pra1_Covid_MP_AG_Web_Scrapping.py
+* Codi python per a les gràfiques comparatives: Pra1_Covid_MP_AG_Grafics_Comparatius.py
+* DataSet amb les dades resultants: Covid.csv
+
 
 ***DOI***
 
