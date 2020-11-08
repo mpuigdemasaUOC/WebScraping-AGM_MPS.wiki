@@ -15,7 +15,7 @@ L'equip format pel Toni i la Marta ha treballant amb ganes i il·lusió en aques
 * Document en format pdf que inclou les respostes de la pràctita: xxx.pdf
 * Codi python : xxx-py
 * DataSet amb les dades resultants: xxx.csv
-
+Prova vprvo
 
 ***DOI***
 
