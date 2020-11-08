@@ -22,6 +22,4 @@ L'objectiu d'aquest activitat pràctica de *Web Scrapping* ha sigut proporcionar
 * DataSet amb les dades resultants: Covid.csv
 
 
-***DOI***
-
-[doi](https://doi.org/10.5281/zenodo.4244203)
+***DOI:*** (https://doi.org/10.5281/zenodo.4244203)
